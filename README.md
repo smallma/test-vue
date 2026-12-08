@@ -4,18 +4,11 @@
 
 ## Build Setup
 
-``` bash
-# install dependencies
-npm install
+Use Node.js 20.19+ or 22.12+.
 
-# serve with hot reload at localhost:8080
-npm run dev
-
-# build for production with minification
-npm run build
-
-# build for production and view the bundle analyzer report
-npm run build --report
+```bash
+npm ci
+npm run dev          # localhost:8080
+npm run build        # dist/
+npm run build:report # dist/report.html
 ```
-
-For a detailed explanation on how things work, check out the [guide](http://vuejs-templates.github.io/webpack/) and [docs for vue-loader](http://vuejs.github.io/vue-loader).

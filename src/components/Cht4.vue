@@ -12,7 +12,7 @@
 
 
 
-<script>
+<script lang="jsx">
   import Vue from 'vue';
 
 

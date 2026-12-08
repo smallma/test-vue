@@ -63,8 +63,8 @@
     </transition>
 
     <transition
-      v-on:before-enter="handleBeforeEnter",
-      v-on:enter="handleEnter",
+      v-on:before-enter="handleBeforeEnter"
+      v-on:enter="handleEnter"
       v-on:leave="handleLeave">
       <div v-if="textVisible">Text Visible</div>
     </transition>

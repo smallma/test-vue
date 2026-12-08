@@ -1,11 +1,6 @@
-import Vue from 'vue';
-import Vuex from 'vuex';
-Vue.use(Vuex);
-
+import { createStore } from 'vuex';
 import number from './number';
 
-export default new Vuex.Store({
-  modules: {
-    number,
-  }
+export default createStore({
+  modules: { number }
 });

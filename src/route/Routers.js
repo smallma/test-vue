@@ -1,6 +1,5 @@
 import Vue from 'vue';
-import VueRouter from 'vue-router';
-Vue.use(VueRouter)
+import { createRouter, createWebHashHistory } from 'vue-router';
 
 import Cht1 from '../components/Cht1'
 import Cht2 from '../components/Cht2'
@@ -47,14 +46,14 @@ const routes = [
         component: Cht5ChildEmail
       },
       {
-        path: '*',
+        path: '/:pathMatch(.*)*',
         component: notFoundTemplate
       }
     ]
   },
   { path: '/cht0', redirect: '/cht1' },
   {
-    path: '*',
+    path: '/:pathMatch(.*)*',
     component: notFoundTemplate
   },
   {
@@ -73,8 +72,6 @@ const routes = [
   }
 ]
 
-const router = new VueRouter({
-  routes
-});
+const router = createRouter({ history: createWebHashHistory(), routes });
 
 export default router;
